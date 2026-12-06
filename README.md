@@ -1,10 +1,10 @@
-## Code, curiosity & accessibility
+
 
 <div align="center">
 
 # Ismail Ezzyani
 
-> Frontend or full-stack engineer
+> full-stack engineer
 
 <p align="center">
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=ismailezzyani"><img src="https://www.gitskins.com/api/section/hero?username=ismailezzyani&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202433450%3Fu%3D0548f703a659d218532c8269412a4d4be0a4750a%26v%3D4" alt="ismailezzyani hero visual" /></a>
